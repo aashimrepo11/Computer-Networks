@@ -1,0 +1,6 @@
+[
+  { "name": "My website", "type": "http", "address": "https://example.com", "intervalSec": 30, "slowMs": 1000 },
+  { "name": "SSH", "type": "tcp", "address": "example.com:22", "intervalSec": 30 },
+  { "name": "MX records", "type": "dns", "address": "example.com", "resolver": "8.8.8.8", "recordType": "MX", "intervalSec": 60 },
+  { "name": "Cert expiry", "type": "tls", "address": "example.com:443", "intervalSec": 300 }
+]

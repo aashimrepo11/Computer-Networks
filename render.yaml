@@ -1,0 +1,15 @@
+# One-click deploy: https://render.com/deploy?repo=https://github.com/aashimrepo11/computer-networks
+services:
+  - type: web
+    name: netpulse
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: ADMIN_TOKEN        # required to add/remove targets; copy it from the Render dashboard
+        generateValue: true
+      - key: TRUST_PROXY        # Render terminates TLS at its edge proxy
+        value: "true"
+      - key: ALERT_WEBHOOK_URL  # optional Discord/Slack incoming-webhook URL
+        sync: false
